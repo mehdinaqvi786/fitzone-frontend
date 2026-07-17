@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Fitness - Fitness Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Teko:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link rel="stylesheet" href="lib/animate/animate.min.css"/>
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid header-top">
+        <div class="nav-shaps-2"></div>
+        <div class="container d-flex align-items-center">
+            <div class="d-flex align-items-center h-100">
+                <a href="#" class="navbar-brand" style="height: 125px;">
+                    <h1 class="text-primary mb-0"><i class="fas fa-hand-rock me-2"></i> Fitness</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+            </div>
+            <div class="w-100 h-100">
+                <div class="topbar px-0 py-2 d-none d-lg-block" style="height: 45px;">
+                    <div class="row gx-0 align-items-center">
+                        <div class="col-lg-8 text-center text-lg-center mb-lg-0">
+                            <div class="d-flex flex-wrap">
+                                <div class="pe-4">
+                                    <a href="fitnesshub@gmail.com" class="text-muted small"><i class="fas fa-envelope text-primary me-2"></i>fitnesshub@gmail.com</a>
+                                </div>
+                                <div class="pe-0">
+                                    <a href="fitnesshub@gmail.com" class="text-muted small"><i class="fa fa-clock text-primary me-2"></i>Mon - Sat: 8.00 am-7.00 pm</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 text-center text-lg-end">
+                            <div class="d-flex justify-content-end">
+                                <div class="d-flex align-items-center small">
+                                    <a href="login.html" class="login-btn text-body me-3 pe-3"> <span>Login</span></a>
+                                    <a href="signup.html" class="text-body me-3"> Register</a>
+                                </div>
+                                <div class="d-flex pe-3">
+                                    <a class="btn p-0 text-primary me-3" href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn p-0 text-primary me-3" href="#"><i class="fab fa-twitter"></i></a>
+                                    <a class="btn p-0 text-primary me-3" href="#"><i class="fab fa-instagram"></i></a>
+                                    <a class="btn p-0 text-primary me-0" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-bar px-0 py-lg-0" style="height: 80px;">
+                    <nav class="navbar navbar-expand-lg navbar-light d-flex justify-content-lg-end">
+                        <a href="#" class="navbar-brand-2">
+                            <h1 class="text-primary mb-0"><i class="fas fa-hand-rock me-2"></i> Fitness</h1>
+                            <!-- <img src="img/logo.png" alt="Logo"> -->
+                        </a> 
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                            <span class="fa fa-bars"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+                            <div class="navbar-nav mx-0 mx-lg-auto">
+                                <a href="index.html" class="nav-item nav-link active">Home</a>
+                                <a href="about.html" class="nav-item nav-link">About</a>
+                                <a href="course.html" class="nav-item nav-link">Courses</a>
+                                <a href="suppliments.html" class="nav-item nav-link">Suppliments</a>
+                            
+
+
+                                <div class="nav-item dropdown">
+                                    <a href="#" class="nav-link" data-bs-toggle="dropdown">
+                                        <span class="dropdown-toggle">Workouts</span>
+                                    </a>
+                                    <div class="dropdown-menu">
+                                        <a href="biceps.html" class="dropdown-item">biceps</a>
+                                        <a href="tricep.html" class="dropdown-item">tricep</a>
+                                        <a href="chest.html" class="dropdown-item">chest</a>
+                                        <a href="shoulders.html" class="dropdown-item">shoulders</a>
+                                    </div>
+                                </div>
+
+
+
+
+
+                                <a href="contact.html" class="nav-item nav-link">Contact</a>
+                                <div class="nav-btn ps-3">
+                                    <button class="btn-search btn btn-primary btn-md-square mt-2 mt-lg-0 mb-4 mb-lg-0 flex-shrink-0" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fas fa-search"></i></button>
+                                    <a href="#" class="btn btn-primary py-2 px-4 ms-0 ms-lg-3"> <span>Get Quote</span></a>
+                                </div>
+                                <div class="nav-shaps-1"></div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+ <!-- Navbar & Hero End -->
+
+        <!-- Modal Search Start -->
+        <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Search by keyword</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body d-flex align-items-center bg-primary">
+                        <div class="input-group w-75 mx-auto d-flex">
+                            <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
+                            <span id="search-icon-1" class="btn bg-light border nput-group-text p-3"><i class="fa fa-search"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal Search End -->
+
+        <!-- Header Start -->
+        <div class="container-fluid bg-breadcrumb">
+            <div class="container text-center py-5" style="max-width: 900px;">
+                <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Chest Workout</h4>
+                <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                    <li class="breadcrumb-item active text-primary">Chest</li>
+                </ol>    
+            </div>
+        </div>
+        <!-- Header End -->
+
+
+
+<!-- Biceps Workout Section Start -->
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="text-primary display-5">Chest Workouts</h2>
+        <p>Below are some of the best Chest exercises to help you build stronger Chest.</p>
+    </div>
+    <div class="row g-4">
+        <!-- Exercise 1 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMSEhUSEhIVFRUWEhUWFhUWFxUVFhUVFRUWFhUVFRUYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGhAQGy0fHyUrKy0tLS0tLS0tKy0tKy0vLS0tLS0tKy0rLS0tLSstLS0tLS0tLS0vLS0tLS0tLS0tLf/AABEIALcBEwMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAEAAIDBQYBBwj/xABDEAACAQIDBQYDBQUGBQUAAAABAgADEQQSIQUGMUFREyJhcYGRMqGxBxRCwdEjUmLw8RUWM4KS4RdDY3KiJFODstL/xAAZAQADAQEBAAAAAAAAAAAAAAAAAQMEAgX/xAAmEQACAgIBBQACAgMAAAAAAAAAAQIRAxIhBBMxQVEiMiNhFIHR/9oADAMBAAIRAxEAPwCgdtJQbYJtLkNcSo2udJCD5Nc1+Jmah1hNPhIKh1hFPhNRjOK1jCadY3FoMp1hlFwIn4GvJotn1zaW2HfSV2xMHVrC1Kmz+Q09TwE1mC3KrsL1HSn4fEflpMU6TN0XwVHa2MsMPWPCWSbii92xBPSyW+phaboBbWrk+a/7yblH6dWyqd7axibTANiZYYrdesL9nVRh0a6m3taZfam72NW57AsOqFW+QN44pP2ct8Gl7fONDBRUYXEzuD2g1Oy1FZD0YFT7GEHbCk8ROu2wU1RcCoxMdVxBHOUlbaygHWAU9q5zxgsTY+7FM1o2ibTuHVmNzzmbfHgcTLfZ21BYAak6ADUnyHOJ42PuRNJg0KwrH7Sp0EzVWOvwqNWc+A5DxlJh8VUzMWpuqqLnOrKDyA1Ezm0q7VKhdzrp4ACx4eA/WEcbvkjOSfKLbFb5VM1qQSmLE3ABYDjq7fkBKmtvXiiT+2cC+lmYWHI8dJVVFzWOoGbh4/0IjGpHW4/r4zSoxRPll9g98cQhs1Q1F5h7P82/LpNRsneGhiLLpTc6WJGUnoCTofAzzCoOUdSc34RSxphdHrtUWNiNYsg6Sk3M20cSvY1D+0Ud1j+JF0IP8S6a8x5Tb0sFTK8JncGnR3uqKZLWkNTDA62huMoquo0ktGkCvwk+8VMNkVQQCJ1EMWgM3ev5STE4VQLgGFMe6K2nTtrH/eNeJ9zE1QcDBmAvFQcMN7S/An3Miep4n3MtMFgEyjixIlbjMPlcraOmcpqxgf8AiPuYo3sYojo804LeUm06tzLVzpKLHprNWNKznI3RVVF1hVPhAnOsLThNBmFTS5mr3E3eTFYtFrf4KDtKvio4Lp1NvS8yVNrGek/Y6b165Iv+zpgf5nNz7TmbqLZ1FWz1k06SU1FOkKaW7oHc7vIgSNSp6+sk29ilYZeg0lfhH5cZilVmmN6lnSwQawUzuKw2QaTtOpkFwNbSnxW2rHvTmUYJDi5tkeJqGCo7E21lrsymMRc8pb0sBTQSXab8Fu8lwzL19mmquV1V1P4X1HpzB8RMbt37PDmDYesijmlQscp/hcA3Hgfcz1DGgW0maxzG5nUXPG+Baxy+TzbEbk40DQUn8FqqD/55Y7Z+5mPc5exCfxPUpBR46MT7Aza9vrDf7QAGkp/lT+IH0kfpWbN+z7D07Ni8R2rfuU7qnq3xH0tNTgmweH0pUUB8FF/VjcmUTVHc92B7fxYwygE3dgT5Lw08SdB6ziE8mWaic5YY8MHJmlxB7WialtKjtlHIAEov0vMVtjDZSSAOKkkaj1v4Wt4EdJr1qD7nQDf+2CQOBIFyv5e0o9t4Jmp3sbtcnTj0JI0E0v8AZmXH+qMtWp5cumjD9DeAYonQg+snxdVkIUm4XS1gLaa8vOC1rFbg6eh1nZRAxX6fzrOMBHORpx4a6/nGoL8P5/nSOxNFru1jeyxCMNLENbqL2I9j9Z6FW3gYVHoKWQqdWKhgR4cPD3nm+GwhLKxHE2t/PlLzeXFulfOptmp0205dwAg+0IpSlRDPajaNfQWrUrqta4p/EGAsr9AD18OU02IqLTplrgADidJjd1t5F7O7U9b2ezEBj1Km66+Um3kr4bGIKfaVqS3BZUKENbhqwNhIuaUqfBVYZOKa5sJwmNFRi2YWBsANdZJtLGOMqr3mbRVUEsetgJS7I2ZhcMLK9d9b956Y+iS8O20VctNMmmrXux8za/pFLLFeDpdPN+QfCbLqBi+IZKfRSczeZC3tD3xGFAsajuf4RlHzmcx2JZuDAyuz2veReWTNMemj7ZsxvOlIZadH1LXldW3oLG5p0/Vb/nMs2KN9J3V4rkzrtY16NN/en/pp/pWKZMrFCmGsPhRV7ZeEz+NqdZe37usoNpcTNuPyZMj4KmqReEodIIyawpOEuZxYci89M+ybEKtWuAdSiewY/rPMaSXM132dVSmOUXtnpsvqLMPoZPL+jO8f7I9K3kxpQZhw14cfaVmyd4ASNeEm204JKk2tc+N555tKoaTZ0ax6cvWYlGzdaSPYv7bFtZSbU2gjTAYXeVn7pFj5xY3HurFHUqwtcHxFx8jG8cvYRlBeD03YO1kp0+NxfWEYjeguctMaDiZ5rs+s2X4j5SwwO1CP2RspJ48j6znVo6ai3dGwfarHnB6mODcY3DYBbXd7+HKR47F4emOAnB2qAcfXsdJJglLWvKHGbVVmstuPKGYrbSU6Wh72kKKXwbbBlFUsSAFBJPQDUzzd8UMdjGZ37NPiLEFslNe7TGUceIPqTDNrbcvhXRW1Ki/qRpM7utiwMSmYDK9QI3H4W7vG/Wx9Jt6WDjCU159HldXJSyxhP9bV/wC3/wAPStm1jTC4eqbFGKK34Sp7wI6X8+Xvr8PTUUwh73Xh+cy2EzYiqvaJkZauV7ai1iQBpp/SahcLlXKNR4206cechvtyXeJY5aoyG9O64qEvSsL8BpxB5THPuzXW4AW3UGek7TqZVOamSeRNMMPdD+QmbFc5soCelM21/wA857skWjii1ZicRsSsNMvtLXZGxhe730tfQ+k0deta+oJ/dWkdPQNcwSirlr5WXxuye4zR92TQ+zFcgG3AEyIul2H1/wBoFvLiP2t8ylWQAAXuoUADNcDU3vp1hm9S5Gpu1zxsON7C35zJ7WxINU8Ba1xfgzAMR8wPSaMH7IydTFaNv7wWuwsWRnW/Q/UQ8YzXWZ/Ydaztfmp/+0uKw0vJ9RH+Rlukl/EkXFLGaRtXGXlEtczr1HtIaGlyLqnWvzhPZZhxmW7YjiY9dqPTI1nfbJuYZjXZXyicwzPe5JlbU2pma8lbaGk6o5uy2esbxTOttTXjOw0YboLZbpM3tGkVN5o0qWEDxgBBl4OmZppNGRZrmFLwixNIAxy8JczjKNSxh2ztp9lXpVf3Kik+V+98ryvCyQUoPwNeT2DeIa3HC1/MHUTD7QUG56zZbKb7xgKNTNdkXsnv1Thf0tMzjaXxdL/yZgXDo9BfkrM5STK48xLLfWofvIZSbNRpH/xt+UAxIyk9ZYbWIfsT/wBBAfQmXg+bIZEAYTalRfwg+4k9XazNoRlHgPzhmGwgI4TrYMX4RtR+HClNewrZW3iQKbNbkpN9fA+MtQKZ+NQT43mfbAL0kvaG2UnhwJ/OSlBei0Mj9lhi6lEcAAfCD4TZiVCCTw8dJTYvOpsQRIlx5GlzOe2/RTur2WW8zIihEN7m5t0X/e0psACLMNCNb+PKM2hXLsB/CB794/K0a1TUKDpN+GOsUjy+olvNs+g9g4qnXFColrNT7Q9S5GVr+KnuwXe3eOpRtTp8+QVnPPgFEwO4+0DRxeDp5iFqFwRfQ3pORcedp6bj2VSSbcCJiyw7Uq9GvBk7y2fk8w2rvVXL9mTkI+LMrkjS/Sw0j8DXL2LvmtrmBNz84TtKi1eqUpG/IsQLBfFrXsOk1GD3cpJRY8Tk1JFr252HCcyca4RpipLyYjam2AO6jlfCxa/mOsqMNtOqbsHJAOp7M6efsZc7V2RkbNTIzAnTn5g9Ytk6HUW46WAFzxNgBrOk4qJy1Nssax7alReqQbFszWsAops1yPBlT2nmmNr53Z/3mJ9zNbvriSop0VNlyMxA53awB9m95inMvgjS2+mXPO3r8DsBVK3Il5hcfmSx4yj2ZWC3uL3lglZBqJxmVstgdRDqeKtyh9LFraZ+pWB4aQrCUiRckhfr5SSgWcwvaGJUKSbeHW8qUxI/Fr+kNqbOVjmYsbcBcAD5Rhwijgg8yS3yOkookXOwfC4N67hKCszn8IHTjrwjNq4KpQBVz3wbEDW3r1mq3GTJiHqnXJRIHQZiP0lBvPjQ9epb4c5t49Y/dCu0Z8UyYpPeKdWc0i+pHQQXH0zraFYW1hrI8dVFol5E/Bmat76zq8J3EtcxnKXICTjJmNoPTfWdrVLwA9D+zDGBu3wrfjTtE/7l0PytJ9q4XQzFbuY40K9KsD8Dgny4MPYmen7x4UByV+FwGB8DrMWaNOzbgl6POsTRuSIbiaH7LDtx7rL/AKW4fOdx1LU+cdh6n/pyp/5dUEacA41F/MCPGzrKvYXg10klRLQXCYoSTEYoSlMz8DzUEgdLxUtYStOcnRqttbKWtRSooGYU14fiAH1mPaioPeUWHEzW7PxZbCWB71N19rj8phd4Nqq1NygysztSKn8JF+0+Wn+YS08dtNezN0+bVSg/KM41QuzMNMxJ8gTp8rR1FReQpCMMe8o/iH1mlEJMunxXZYqjUH/JyMPQ6j2nrzP29MMpuCARzDKwBB+c8P2rUPbN4WHyE2f2f7fKEUHPdvdDz43ZPIzJ1EdnZs6Z6wRrhh2FgFsL8OvnNPj6Bp0GuR8GvmRKvau2KdIqDYZhpymZ2vvMMnZpYGowvYm1/I6eotMagzbum0D7wUySrp8J5jrbr6GB0V1zHSw16wSjtYhrkAn1Itw0/nnB97ds2QImjMutuV7gn2+spGDbSOZZUlZndv47tqzvy0VfJRb63lQY9jGz0EqVHmt27HUwbadYVhsOWNtfaR7PW5I8v5+c0+y8OASPxAAn+G/AHxkZvktj8DcNshVFzdm8eA9OckrIZaqkHqpJWUBKZnDTkxpSRBCwJ9mMUo1WGpZgoHkL/nMjiKBznNxvrNTiKmVQg5an6mZ0m5J6mKyiXBEKcUKRBbnORWdUV1OpUA4GR1hUbkZ6cN2R0iO7I6TRaMVnlX3VukkOEa3Cenf3ZHScO7XhHshHln3J+k4+Bf8AdM9WXdsdI47tjpDZAeVU6LjkZ6zsfENiNnUnPx070z/l0BPykf8AdkdJdbC2SadOtTHBhmHmBr+UlmpxK4ZVJGDNLKxza6385VYRjetT1/aoxA/iXvL9Jpdq08r2t5SkxJCVFcj4WBPlzEzQlTN2SNxM9SrOORjnrv0M9Lo7ro4DoLqwuPIyT+6A6TdujzTznDYxhyMMG0D4zfJuiOkkG6C9Jy3Edsyu7WPuzU2vlqoynwNtDKnbuCNWp3ms+QW0ABb8WgtYnjfmZudsbs9lh2qoLMhv6fyJjsbi1xNQsoynIoK87jiRNGJpqjFmTU9kZavhmT4haTbMp98MeC6+3D52l9Rxa3yYhSw5MOPr+sH25WoqMlFCt7XJ0J6ekpqlycd1viio2yxFYn94Aj2sfpO4baJUWird9Rfl7+YggwzciD56SE4WzZiyUqPUMFi6eLppUcB2ChWU20bj631ldt2hTpkL2XG3C62vwuVNj5zL7BxlWg3AFb3tmIIPUWl1tHbhc3Yr46ddTpbXiZB4pXwaYdQkqI63ZoLZQTp6Dw5zOYyuXcsevyGghW0No5+HEaX/AElaTKY415JZcmzExnCZwmcy3lSQXsmqVqC3Ei3zB+gmhwWJFIEE3ZtWPjM9g6bIy1OjCw5nqJ6HuFu8mLp1C+rK9vlOJVQ035Kj+1hI22oJ6Cfs/p9Jz/h9T/dkqid7s8+O0xO4XHguL8Bdj5AXM9A/4fU/3Znd9Ng0sFSAW3aVO6OuUasfoPWEtUjqEm3RkMVj2di3AEnTz5SOjqZEEltu/s81qyU1GrMAPLmfaRNZd4HYyGmpY2JFzFNdX3OLMTmYcNB0AsPpFOtP7M/f/otez8oskgVm5kfl7mc7Y8CV9Dc/KMiEFfCcynpGNWI5gf8AcbRDFE6A38gbe8AJQPCdzeEiGItxYeQ1M6tQ/wBf0gBKvlJ8O9jw8PeCGpbUkQrB4+mKNdyVFgAGJHO+mvlFJ0jqCuSRSY/d4VXPE21vwUX5X5nThK3FbjLlvVfIDw0AX/VfjH7kb9pVxLbPqkEO1Rabg8WAuoJ4cjYzSUVOTEYZ2Rgtnp94NkVrqym50Fxf1MzuNcm9TbtFIMWuzaK0ahzlfhF+8QdRJdlbzfeVLUkXunVSdSPAzIbfDVMI65lLUXZQ2YHNrdADfXiBK/cjCVsMxrPWpjQ/sQwZm9QbA+8pFSlG0yc4wjKmvJ7DQxSNqP58DJVxCXtPPdjbYpivWZawZaqhlUm2Vl0bjwNiPaW+HxxYkjLbrmlI21ZlyR1lRp8TVpuGpnUMpBnge8WyXw2JYKSAGup8OU9STaTBtFU6/vCUO9uDOIINlVuoYS2O0yUjC09oJW7jWWoPZv0MscNTFWmaT/Gnwk816HraDVNyqrEsHX3H5QvAbIxNNlzZXA5g963MeM0xl9M08fuJR4nDFG1Fvp/tBrkTQ7VUqxV1a19GsdR42lBiSF4MCP54jlG6CDfsYcSfCRNUJ4mNeoOsjLybZdIfeKxMarCTUniGEYXBA6sdOg4mEMqqp4AXt+sbTDW7qkwZsDXY6rpfhyhYtWwug2dh0AsBPTfslxlsS1O3xpc+am1/mPaYDZO7eKc3RR7z2X7Nt3fu4L1Kf7UjVz06C/CSm0UN12IkdYqguzKo6sQB85nPtG3iq4KhTaiBmqVghdhcIoRmJtzJyges8k25tPH4xTXaliKtNTYOtNmTxyhR8wJJspGFq26PejiaQteogvw7w18us8R+0Ptq+Md2UhB3aY0PcHOwOlzc+0yuy9oPUrKAb2Nze+gXiOol5i9qdpWWkFQO12YoCBlA9TfxnM78F8eNJ2UbUCDw/WeifZFs8NWeqR/hpYebn9AfeUOJRENKmLZ2R6h14ICoHqbn2l/sneP+z8T2AA7JgjOpALd5bjKwPK8mnzyUyR/FpHquQRSPBbSo1UWojjKwuL6HjbUHyilrRhpmApYhHNzSY+LHSSV8ao0Bt4Lb/wDMiY3Gus5lPKw9IxDlxo5oLfvNa48bERVMRm4Zjp1AHyE4t+YBkwqnwgAymUXr42Y/WPWiragMPEsb/ONSub629pIKxPS3lAAT7rQv3szeZ5+EMGz6RUizBTyNre2WN7e2pA9p1MWW0yi0GNDaezsOguq0wRwOW7X63PORjY9G5dlBuBfukZh0c8SPCS/eypvkX1EZVx+biLeAiqzpNorK2w8LqFpUQCbkZCbm/GSYXY+GQEtSpn/4wAPKEM1tRedFYsLXnQm2/JX1Nn0CTlFMXPAL9NJIMFRRNBY242I15wrJre/vJal2FiRHZyUlPBIXBB4XP4gfa87jdmUiBcC3iT16y2p08puLH0jaz59CBpOtjmikwWz6KX4WHRidDxvcfrIa2ApKbhiLa3zWPsRLM4cKb5V9RH5AwsQPTSPY51K+uaLADOQenEe9oOMJRv3ypHiP0Et3wKjXSRLhVOhuD1ENh6lDX2FhW1ATw0N/lITu5hSOCg9QSPrNB/ZtMG5BPrHVsFTaxAa/jwj2HRmf7sYfr7XjhuvQ5O3yv9NZfDZgBvlPvaTNgkt8JB6Q2DkoE2DT4Zz5MLexhWD2UqEWqMD0IVgRLMYIWsVJ6eE4uEy8vS0TaDkstlqKbBrX5Appx/hOmk9C2VjTUXVr+JQj5g2nnWGpEEGmzA8weB9JrNkbRW37RSpH4gTf16yTOkH7zbu0cdTWliBUyq2YFGYDNYre4N+BMkp4FlQJRrZERQFSnSRbBeQBFr2hSVza9OoG8Da8X3xfxqFPUCIZldqbo067pWas61AD3+wRXYHk1kAb3lHU+zHJWOKp4sklbW7IGw05DgdJ6MtV791g9O19baeHCNqVFPVT1X+kDpSa4R5HtLdZvvAr/eEzrTFO2Sylbki4vx1EZW3W7atTq4ivlyqq91CEYLfKWIPQgXBHAT0faWJJFrq48ePvM7WZc3NfmL+sSSG8kmqG0ty9O5tBQvIZAbDzz6xSzp1zYf4Z8SBeci1Xw670/oE7dBOql45GE5Uq2nRI6y2kLAmcWvCRWFoxECUI9hGNWnUeAxqUCTCRTsI4VBIalW8QyGpqZLRw3OdoiTs+kAIMQoAkGH4ySoLyWgloCHlR0gdXjDWaDAawASJccJHWp2GksKai0grLeOxFRVQmdTCnrDuwvJ6eGjsClqYZuskw+FJ5y1qUJGtI3hYwOthSOcZRvwMthhyZC+DisRGaR5SMMRxEssPQhQwAPKFgAYTXlCnw1+IhNHCZTLOhSHSICipUl4WlhhsMOl4bUwIPKdTDkRAMGDXiNJxqhXQ94QhFMlyDmIDBlpo3AlT7SVVdBxzDxjatIcpCMQRoYACY5VflYyuOzb87y8bK0hNHpACqGzR0ilwKcUYGaVZyokeWkZeAEQpSZaMStJleMCLsIhSkjVBI+0iAkCR3ZRiPJgwgMZkiKxM0jBgBMtOONOdpiOcxAQPGosbVaKiYwCraSErCEjWSIRGsJpiQKkNoU4Ac7KJaEMWnEacAIloR33SEUhC0SAFYuGtC6NOFmjGhLQAfTw4MIXCRUGhixgDrQkooCPMZ2loAd+7CR1qAhC1BI6rQGVdVI0YcGEVViptEAI+BnFwhEs0YR9hGIruwihxWKAHmhqxAxqrJQIwEDOmpGsY20AO545Z1Ek604hjVjs0cVkZiA6ZIiyNBJkEYEyCNcx14wiIAd1klJJ3LJUSAEiiIxyiIiAHEENoCCKIVRgIOpidZY2lJbQGMprC6UgCwinACcCcZI6mZKFjEDKtoVTMWSIC0AJbSKokkUx1oACaidzydkg7paAHSJE1OPVo+AA3CODyVlkZSAHO0nY3LOwA84V441JyKdAcNSdWpFFEBMlSSipORRDOGrOZ4ooAPVpMrRRRAOzRFpyKAHVaTIYooASiIxRQAQMnpGKKAgyiYSsUUAHiSLORQAIpmEpFFGBIBEViigBHHgxRQA6ZE8UUAB2EQaKKADw07FFABWiiigB//2Q==" class="card-img-top" alt="Bicep Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Pushups</h5>
+                    <p class="card-text" style="color: #6c757d;"> A bodyweight exercise that targets the chest.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 2 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://media.istockphoto.com/id/1028273740/photo/man-during-bench-press-exercise.jpg?s=612x612&w=0&k=20&c=pTNDqP6UbgTm39u9GHFqDiH13o1cm1l4xYHBdoiSdkg=" class="card-img-top" alt="Hammer Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Barbel Bench Press </h5>
+                    <p class="card-text" style="color: #6c757d;"> Lying on a bench, press a barbell from chest level to straight above your chest.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 3 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://thumbs.dreamstime.com/b/bodybuilder-performing-chest-press-dumbbells-muscular-man-exercising-weights-dumbbell-bench-muscles-46302562.jpg" class="card-img-top" alt="Preacher Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Dumbbell Bench Press</h5>
+                    <p class="card-text" style="color: #6c757d;">Similar to the barbell bench press but with dumbbells in each hand, offering a greater range of motion.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 4 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://d1lcvt77zgh63s.cloudfront.net/wp-content/uploads/2020/03/incline-bench-press.jpg" class="card-img-top" alt="Concentration Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Incline Bench Press </h5>
+                    <p class="card-text" style="color: #6c757d;"> Performed on an inclined bench, this variation targets the upper chest.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 5 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/screen-shot-2022-08-16-at-11-46-14-am-1660667022.png?crop=1xw:0.9953736033519553xh;center,top" class="card-img-top" alt="Barbel Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Decline Bench Press</h5>
+                    <p class="card-text" style="color: #6c757d;"> Done on a decline bench, this targets the lower portion of the chest.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 6 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX8FdVXseKHkKBtZulg0Y3Dw9N5n8nOHum-g&s" class="card-img-top" alt="Chin-Up" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Cable Chest Flyes</h5>
+                    <p class="card-text" style="color: #6c757d;">Using a cable machine, bring two handles together in front of you in a wide arc, isolating the chest muscles.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Triceps Workout Section End -->
+
+<script>
+    // JavaScript to add neon red hover effect for inline styling
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('mouseover', () => {
+            card.style.transform = 'translateY(-10px)';
+            card.style.boxShadow = '0 0 20px 4px rgba(255, 0, 0, 0.8)';
+            card.style.backgroundColor = 'rgba(255, 0, 0, 0.1)';
+            card.querySelector('img').style.transform = 'scale(1.05)';
+        });
+
+        card.addEventListener('mouseout', () => {
+            card.style.transform = 'translateY(0)';
+            card.style.boxShadow = 'none';
+            card.style.backgroundColor = '#fff';
+            card.querySelector('img').style.transform = 'scale(1)';
+        });
+    });
+</script>
+
+
+
+
+   <!-- Footer Start -->
+   <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+    <div class="container py-5">
+        <div class="row g-5 mb-5 align-items-center">
+            <div class="col-lg-7">
+                <div class="position-relative d-flex" style="transform: skew(18deg);">
+                    <input class="form-control border-0 w-100 py-3 pe-5" type="text" placeholder="Email address to Subscribe">
+                    <button type="button" class="btn-primary py-2 px-4 ms-3"> <span>Subscribe</span></button>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="d-flex align-items-center justify-content-center justify-content-lg-end">
+                    <a class="btn btn-primary btn-md-square me-3" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-primary btn-md-square me-3" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-primary btn-md-square me-3" href=""><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-primary btn-md-square me-0" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="row g-5">
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4"><i class="fas fa-hand-rock text-primary me-2"></i> Fitness</h4>
+                    <p class="mb-0">Dolor amet sit justo amet elitr clita ipsum elitr est.Lorem ipsum dolor sit amet, consectetur adipiscing elit consectetur adipiscing elit.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4">Quick Links</h4>
+                    <a href="#"> Home</a>
+                    <a href="#"> About us</a>
+                    <a href="#"> Our Courses</a>
+                    <a href="#"> Our Features</a>
+                    <a href="#"> Testimonial</a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4"> Contact Info</h4>
+                    <div class="row g-2">
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                                <div>
+                                    <h5 class="text-white mb-2">Address</h5>
+                                    <p class="mb-0">Iqbal town</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <i class="fas fa-envelope text-primary me-2"></i>
+                                <div>
+                                    <h5 class="text-white mb-2">Mail Us</h5>
+                                    <p class="mb-0">fitnesshub@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <i class="fa fa-phone-alt text-primary me-2"></i>
+                                <div>
+                                    <h5 class="text-white mb-2">Telephone</h5>
+                                    <p class="mb-0">0300 0000 00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4">Recent Work</h4>
+                    <div class="row g-2">
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-9.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-10.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-11.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-12.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-1.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-2.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-3.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-4.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-5.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-6.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-7.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-8.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+
+<!-- Copyright Start -->
+<div class="container-fluid copyright py-4">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-md-0">
+                <span class="text-body"><a href="#" class="border-bottom text-white"><i class="fas fa-copyright text-light me-2"></i>Fitness Hub</a>, All right reserved.</span>
+            </div>
+            <div class="col-md-6 text-center text-md-end text-body">
+                Designed By <a class="border-bottom text-white" href="http://syedmehdishah.rf.gd/?i=1">Mehdi_shah_official</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Copyright End -->
+
+
+
+
+
+        <!-- Back to Top -->
+        <div class="back-to-top">
+            <a href="#" class="btn"><i class="fa fa-arrow-up"></i></a>  
+        </div> 
+
+        
+        <!-- JavaScript Libraries -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        
+
+        <!-- Template Javascript -->
+        <script src="js/main.js"></script>
+    </body>
+
+</html>

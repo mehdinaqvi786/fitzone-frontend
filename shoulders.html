@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Fitness - Fitness Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Teko:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link rel="stylesheet" href="lib/animate/animate.min.css"/>
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid header-top">
+        <div class="nav-shaps-2"></div>
+        <div class="container d-flex align-items-center">
+            <div class="d-flex align-items-center h-100">
+                <a href="#" class="navbar-brand" style="height: 125px;">
+                    <h1 class="text-primary mb-0"><i class="fas fa-hand-rock me-2"></i> Fitness</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+            </div>
+            <div class="w-100 h-100">
+                <div class="topbar px-0 py-2 d-none d-lg-block" style="height: 45px;">
+                    <div class="row gx-0 align-items-center">
+                        <div class="col-lg-8 text-center text-lg-center mb-lg-0">
+                            <div class="d-flex flex-wrap">
+                                <div class="pe-4">
+                                    <a href="fitnesshub@gmail.com" class="text-muted small"><i class="fas fa-envelope text-primary me-2"></i>fitnesshub@gmail.com</a>
+                                </div>
+                                <div class="pe-0">
+                                    <a href="fitnesshub@gmail.com" class="text-muted small"><i class="fa fa-clock text-primary me-2"></i>Mon - Sat: 8.00 am-7.00 pm</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 text-center text-lg-end">
+                            <div class="d-flex justify-content-end">
+                                <div class="d-flex align-items-center small">
+                                    <a href="login.html" class="login-btn text-body me-3 pe-3"> <span>Login</span></a>
+                                    <a href="signup.html" class="text-body me-3"> Register</a>
+                                </div>
+                                <div class="d-flex pe-3">
+                                    <a class="btn p-0 text-primary me-3" href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn p-0 text-primary me-3" href="#"><i class="fab fa-twitter"></i></a>
+                                    <a class="btn p-0 text-primary me-3" href="#"><i class="fab fa-instagram"></i></a>
+                                    <a class="btn p-0 text-primary me-0" href="#"><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-bar px-0 py-lg-0" style="height: 80px;">
+                    <nav class="navbar navbar-expand-lg navbar-light d-flex justify-content-lg-end">
+                        <a href="#" class="navbar-brand-2">
+                            <h1 class="text-primary mb-0"><i class="fas fa-hand-rock me-2"></i> Fitness</h1>
+                            <!-- <img src="img/logo.png" alt="Logo"> -->
+                        </a> 
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                            <span class="fa fa-bars"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+                            <div class="navbar-nav mx-0 mx-lg-auto">
+                                <a href="index.html" class="nav-item nav-link active">Home</a>
+                                <a href="about.html" class="nav-item nav-link">About</a>
+                                <a href="course.html" class="nav-item nav-link">Courses</a>
+                                <a href="suppliments.html" class="nav-item nav-link">Suppliments</a>
+                            
+
+
+                                <div class="nav-item dropdown">
+                                    <a href="#" class="nav-link" data-bs-toggle="dropdown">
+                                        <span class="dropdown-toggle">Workouts</span>
+                                    </a>
+                                    <div class="dropdown-menu">
+                                        <a href="biceps.html" class="dropdown-item">biceps</a>
+                                        <a href="tricep.html" class="dropdown-item">tricep</a>
+                                        <a href="chest.html" class="dropdown-item">chest</a>
+                                        <a href="shoulders.html" class="dropdown-item">shoulders</a>
+                                    </div>
+                                </div>
+
+
+
+
+
+                                <a href="contact.html" class="nav-item nav-link">Contact</a>
+                                <div class="nav-btn ps-3">
+                                    <button class="btn-search btn btn-primary btn-md-square mt-2 mt-lg-0 mb-4 mb-lg-0 flex-shrink-0" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fas fa-search"></i></button>
+                                    <a href="#" class="btn btn-primary py-2 px-4 ms-0 ms-lg-3"> <span>Get Quote</span></a>
+                                </div>
+                                <div class="nav-shaps-1"></div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Navbar & Hero End -->
+
+        <!-- Modal Search Start -->
+        <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Search by keyword</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body d-flex align-items-center bg-primary">
+                        <div class="input-group w-75 mx-auto d-flex">
+                            <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
+                            <span id="search-icon-1" class="btn bg-light border nput-group-text p-3"><i class="fa fa-search"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal Search End -->
+
+        <!-- Header Start -->
+        <div class="container-fluid bg-breadcrumb">
+            <div class="container text-center py-5" style="max-width: 900px;">
+                <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Shoulders Workout</h4>
+                <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                    <li class="breadcrumb-item active text-primary">Shoulders</li>
+                </ol>    
+            </div>
+        </div>
+        <!-- Header End -->
+
+
+
+<!-- Biceps Workout Section Start -->
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="text-primary display-5">Shoulder Workouts</h2>
+        <p>Below are some of the best Shoulders exercises to help you build stronger Shoulder</p>
+    </div>
+    <div class="row g-4">
+        <!-- Exercise 1 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_sZqFmbiDIUU6OfHgcHbOSY6FL5wxK7mHvg&s" class="card-img-top" alt="Bicep Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Overhead Barbell Press </h5>
+                    <p class="card-text" style="color: #6c757d;">  Standing or sitting, press a barbell overhead from shoulder height to fully extended arms.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 2 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://t4.ftcdn.net/jpg/01/26/84/35/360_F_126843544_nX6e9GptzvqopKNeDijOqEydITQc0ESd.jpg" class="card-img-top" alt="Hammer Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Dumbbell Shoulder Press </h5>
+                    <p class="card-text" style="color: #6c757d;"> Similar to the barbell press, but with dumbbells in each hand for a more natural range of motion.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 3 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://th.bing.com/th/id/OIP.4hbTScDe0HEx6hlAIF9d_QHaE8?w=278&h=186&c=7&r=0&o=5&dpr=1.1&pid=1.7" class="card-img-top" alt="Preacher Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Lateral Raises </h5>
+                    <p class="card-text" style="color: #6c757d;"> Raise dumbbells or cables out to the sides until your arms are parallel to the ground, targeting the lateral deltoids.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 4 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://th.bing.com/th/id/R.482383ab019dc58f349268a4ed08b88b?rik=dVdLIHW7QvzwsQ&pid=ImgRaw&r=0" class="card-img-top" alt="Concentration Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Front Raises </h5>
+                    <p class="card-text" style="color: #6c757d;">  Lift dumbbells or a barbell straight in front of you, engaging the anterior deltoids.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 5 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="https://th.bing.com/th/id/OIP.EgdkTwATWLfGfQqJsIBvEQHaFj?rs=1&pid=ImgDetMain" class="card-img-top" alt="Barbel Curl" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Arnold Press</h5>
+                    <p class="card-text" style="color: #6c757d;">  A variation of the shoulder press, rotating the palms as you press the dumbbells overhead to engage all parts of the deltoid.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Exercise 6 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="border: none; border-radius: 10px; overflow: hidden; background-color: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Chin-Up" style="height: 200px; object-fit: cover; border-bottom: 3px solid #333;">
+                <div class="card-body" style="text-align: center; padding: 1.5rem;">
+                    <h5 class="card-title" style="font-weight: bold; color: #333;">Dumbbell Shrugs</h5>
+                    <p class="card-text" style="color: #6c757d;"> Hold dumbbells at your sides and shrug your shoulders up towards your ears to target the traps.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Triceps Workout Section End -->
+
+<script>
+    // JavaScript to add neon red hover effect for inline styling
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('mouseover', () => {
+            card.style.transform = 'translateY(-10px)';
+            card.style.boxShadow = '0 0 20px 4px rgba(255, 0, 0, 0.8)';
+            card.style.backgroundColor = 'rgba(255, 0, 0, 0.1)';
+            card.querySelector('img').style.transform = 'scale(1.05)';
+        });
+
+        card.addEventListener('mouseout', () => {
+            card.style.transform = 'translateY(0)';
+            card.style.boxShadow = 'none';
+            card.style.backgroundColor = '#fff';
+            card.querySelector('img').style.transform = 'scale(1)';
+        });
+    });
+</script>
+
+
+
+
+
+   <!-- Footer Start -->
+   <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+    <div class="container py-5">
+        <div class="row g-5 mb-5 align-items-center">
+            <div class="col-lg-7">
+                <div class="position-relative d-flex" style="transform: skew(18deg);">
+                    <input class="form-control border-0 w-100 py-3 pe-5" type="text" placeholder="Email address to Subscribe">
+                    <button type="button" class="btn-primary py-2 px-4 ms-3"> <span>Subscribe</span></button>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="d-flex align-items-center justify-content-center justify-content-lg-end">
+                    <a class="btn btn-primary btn-md-square me-3" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-primary btn-md-square me-3" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-primary btn-md-square me-3" href=""><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-primary btn-md-square me-0" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="row g-5">
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4"><i class="fas fa-hand-rock text-primary me-2"></i> Fitness</h4>
+                    <p class="mb-0">Dolor amet sit justo amet elitr clita ipsum elitr est.Lorem ipsum dolor sit amet, consectetur adipiscing elit consectetur adipiscing elit.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4">Quick Links</h4>
+                    <a href="#"> Home</a>
+                    <a href="#"> About us</a>
+                    <a href="#"> Our Courses</a>
+                    <a href="#"> Our Features</a>
+                    <a href="#"> Testimonial</a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4"> Contact Info</h4>
+                    <div class="row g-2">
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                                <div>
+                                    <h5 class="text-white mb-2">Address</h5>
+                                    <p class="mb-0">Iqbal town</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <i class="fas fa-envelope text-primary me-2"></i>
+                                <div>
+                                    <h5 class="text-white mb-2">Mail Us</h5>
+                                    <p class="mb-0">fitnesshub@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <i class="fa fa-phone-alt text-primary me-2"></i>
+                                <div>
+                                    <h5 class="text-white mb-2">Telephone</h5>
+                                    <p class="mb-0">0300 0000 00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6 col-xl-3">
+                <div class="footer-item">
+                    <h4 class="text-white mb-4">Recent Work</h4>
+                    <div class="row g-2">
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-9.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-10.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-11.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-12.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-1.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-2.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-3.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-4.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-5.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-6.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-7.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="footer-item-img">
+                                <a href="#"><img src="img/work-8.jpg" class="img-fluid" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+
+<!-- Copyright Start -->
+<div class="container-fluid copyright py-4">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-md-0">
+                <span class="text-body"><a href="#" class="border-bottom text-white"><i class="fas fa-copyright text-light me-2"></i>Fitness Hub</a>, All right reserved.</span>
+            </div>
+            <div class="col-md-6 text-center text-md-end text-body">
+                Designed By <a class="border-bottom text-white" href="http://syedmehdishah.rf.gd/?i=1">Mehdi_shah_official</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Copyright End -->
+
+
+
+
+        <!-- Back to Top -->
+        <div class="back-to-top">
+            <a href="#" class="btn"><i class="fa fa-arrow-up"></i></a>  
+        </div> 
+
+        
+        <!-- JavaScript Libraries -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        
+
+        <!-- Template Javascript -->
+        <script src="js/main.js"></script>
+    </body>
+
+</html>
